@@ -1,0 +1,12 @@
+## General Rules
+- ALWAYS run the npm script `validate` before considering any code changes complete
+- Fix all linter and TypeScript errors immediately - don't leave them for the user to fix
+- Assume that the dev server is always running. You should not try and start it
+- Always use typescript (.ts, .tsx). Never use javascript (.js, .jsx)
+- Don't use explicit return types unless needed
+- All files should be kebab-case
+- Use named functions instead of arrow functions unless it's a one-liner
+- Use named exports instead of default exports unless it's required (e.g. using React.lazy)
+- try not to name your ID's 'id' if you can add extra detail like 'runId', 'taskId', 'subTask2Id'.
+- when you handle errors, beyond just printing the error message, print out the states of the variables that led to the error, so that we can debug things like '[ERROR] Failed to process file: TypeError: Cannot read properties of undefined'
+- if a problem cannot be solved in one iteration, add console logs to the code to help us debug the problem
